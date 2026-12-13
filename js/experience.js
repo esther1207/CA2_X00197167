@@ -30,3 +30,21 @@ experienceModal.addEventListener('show.bs.modal', function (event) {
     });
 
 });
+
+const certificateModal =
+    document.getElementById('certificateModal');
+
+certificateModal.addEventListener('show.bs.modal', function (event) {
+
+    const button = event.relatedTarget;
+
+    document.getElementById('certificateModalTitle').textContent =
+        button.getAttribute('data-title');
+
+    document.getElementById('certificationModalDescription').textContent =
+        button.getAttribute('data-description');
+
+    document.getElementById('certificateModalImage').src =
+        button.getAttribute('data-image');
+
+});
