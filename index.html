@@ -1,1 +1,531 @@
-<nav class="navbar navbar-expand-lg navabr-dark bg-dark sticky-top"></nav>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8/">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Esther Okafor | Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Esther Okafor Manciya</a>
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainMenu"
+                    aria-controls="mainMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="py-5 hero-slate">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <p class="text-uppercase text-secondary">CLOUD COMPUTING STUDENT</p>
+                        <h1>Hi, I'm Esther Okafor Manciya</h1>
+                        <p class="lead">Final Year Cloud Computing student.</p>
+                        <div class="mt-4">
+                            <a href="#projects" class="btn btn-dark-red me-2">View Projects</a>
+                            <a href="#contact" class="btn btn-dark me-2">Contact Me</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mt-4 mt-lg-0">
+                        <div class="text-center">
+                            <img src="images/profile.PNG" alt="Portfolio profile" class="profile-picture shadow">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-5">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <button type="button"
+                                class="btn btn-dark-red"
+                                data-bs-toggle="modal"
+                                data-bs-target="#aboutModal">
+                            Learn more about me
+                        </button>
+                    </div>
+                    <div class="col-lg-4 mt-4 mt-lg-0">
+                        <h5>Quick Facts</h5>
+                        <p class="mb-1">Course: Cloud Computing</p>
+                        <p class="mb-1">University: TU Dublin</p>
+                        <p class="mb-1">Year: Final Year</p>
+                        <p class="mb-0">Location: Dublin</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="interests" class="py-5 section-alt">
+            <div class="container">
+                <h2>Hobbies & Interests</h2>
+                <h5>Personal Interests</h5>
+                <div class="interests-list">
+                    <div class="interest-item">Painting</div>
+                    <div class="interest-item">Sketching</div>
+                    <div class="interest-item">Digital Art</div>
+                    <div class="interest-item">Baking</div>
+                    <div class="interest-item">Tennis</div>
+                    <div class="interest-item">Gaming</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-5">
+            <div class="container">
+                <h1>Projects</h1>
+                <p class="lead">
+                    A collection of academic and personal projects completed throughout my studies.
+                </p>
+                <div class="row g-4 mt-2">
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="images/designthinking.png"
+                                 class="card-img-top"
+                                 alt="Design Thinking Project">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Design Thinking Project</h5>
+                                <p class="card-text">
+                                    A second year design thinking project focused on solving real-world IT problems through a user-centred design.
+                                </p>
+                                <div class="mt-auto">
+                                    <button type="button"
+                                            class="btn btn-dark-red"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#projectModal"
+                                            data-title="Design Thinking Project"
+                                            data-description="A second year project focused on solving real-world IT problems through user-centred design. The project involved research, critical and creative thinking and design thinking to create a hypothetical soultion for users.
+                                            I applied the Design Thinking methodolgy to investigate student productivity and oragnisation problems. I developed a persona, conducted empathy mapping,
+                                            defined key challenges and evaluated potential digital solutions."
+                                            data-skills="User-centered design, Problem solving, Critical Thinking, Research & Analysis, Presentation skills">
+                                        View Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="images/Luggagetracker"
+                                 class="card-img-top"
+                                 alt="Live Luggage Tracker">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Live Luggage Tracker</h5>
+                                <p class="card-text">
+                                    A web-based project that allows travellers to monitor luggage locations and status in real time.
+                                </p>
+                                <div class="mt-auto">
+                                    <button type="button"
+                                            class="btn btn-dark-red"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#projectModal"
+                                            data-title="Live Luggage Tracker"
+                                            data-description="Developed a luggage tracking system capable of monitoring luggage status and location in real time.
+                                            The prject involved designing and implementing a Supabase database, integrating an MQTT broker for live data communication
+                                            and creating an interactive front-end website for tracking passenger and luggage information."
+                                            data-skills="Databse Design, Supabase, MQTT, Web Development, Frontend Development, Real-time data processing, Problem Solving, Team Collaboration">
+                                        View Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="images/Cloudproject"
+                                 class="card-img-top"
+                                 alt="CDF-VA">
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">CDF-VA</h5>
+                                <p class="card-text">
+                                    A cloud-based digital forensic framework that determines image authenticity and verification through various techniques.
+                                </p>
+                                <div class="mt-auto">
+                                    <button type="button"
+                                            class="btn btn-dark-red"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#projectModal"
+                                            data-title="cloud-based Digital Forensic Framework for Image Authenticity Verfication (CDF-VA)"
+                                            data-description="A final year cloud computing project investigating how cloud technologies can automate digital image authenticity verification.
+                                            The framework combines integrity verification, metadata analysis, image manipulation detection and hidden information detection within a unified forensic workflow.
+                                            The long-term goal is to successfully create an automated cloud-based platform for evidence verification, preservation and forensic reporting."
+                                            data-skills="Digital Image Forensics, SHA-256 Hashing, Metadata Analysis, ExifTool, PixelProof, AWS Architecture Design, Cloud Computing, Digital Evidence Handling, Research Methodology, System Design, Technical Documentation">
+                                        View Project
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="py-5 section-alt">
+            <div class="container">
+                <div class="mb-4">
+                    <h2>Education</h2>
+                    <p class="text-muted mb-0">My academic journey and areas of study.</p>
+                </div>
+
+                <div class="row g-4 align-items-start">
+                    <div class="col-lg-8">
+                        <div class="p-4 bg-white border rounded-3">
+                            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                                <span class="text-muted small">September 2023 - Present</span>
+                                <span class="badge bg-secondary">Level 8</span>
+                            </div>
+                            <h3 class="h4 mb-1">Technological University Dublin</h3>
+                            <p class="mb-1">BSc (Honours) in Cloud Computing</p>
+                            <p class="text-muted small mb-3">Tallaght Campus, Dublin, Ireland</p>
+
+                            <div class="accordion mt-3" id="moduleAccordion">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed"
+                                                type="button"
+                                                data-bs-toggle="collapse"
+                                                data-bs-target="#moduleCollapse">
+                                            View Modules
+                                        </button>
+                                    </h2>
+                                    <div id="moduleCollapse"
+                                         class="accordion-collapse collapse"
+                                         data-bs-parent="#moduleAccordion">
+                                        <div class="accordion-body">
+                                            <h5>Year 4 - Currently Studying</h5>
+                                            <ul class="list-group">
+                                                <li class="list-group-item d-flex justify-content-between">
+                                                    Systems Operations & Development
+                                                    <span class="badge bg-warning text-dark">In Progress</span>
+                                                </li>
+                                                <li class="list-group-item d-flex justify-content-between">
+                                                    Deep Learning & MLOps
+                                                    <span class="badge bg-warning text-dark">In Progress</span>
+                                                </li>
+                                                <li class="list-group-item d-flex justify-content-between">
+                                                    Cloud Final Project
+                                                    <span class="badge bg-warning text-dark">In Progress</span>
+                                                </li>
+                                                <li class="list-group-item d-flex justify-content-between">
+                                                    Enterprise Performance Architecture
+                                                    <span class="badge bg-warning text-dark">In Progress</span>
+                                                </li>
+                                                <li class="list-group-item d-flex justify-content-between">
+                                                    Data Visualisation
+                                                    <span class="badge bg-warning text-dark">In Progress</span>
+                                                </li>
+                                                <li class="list-group-item d-flex justify-content-between">
+                                                    Private Cloud Architecture
+                                                    <span class="badge bg-warning text-dark">In Progress</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="p-4 bg-white rounded-3 border-dark-red">
+                            <p class="text-uppercase small fw-semibold text-secondary mb-1">Academic Performance</p>
+                            <div class="display-5 fw-bold mb-1">2.60</div>
+                            <p class="text-muted small mb-0">Current Stage GPA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="py-5">
+            <div class="container">
+                <h2>Work Experience</h2>
+                <p>Professional experience gained through industry internship and project work.</p>
+                <div class="card">
+                    <div class="card-body">
+                        <h4>IT Intern</h4>
+                        <h5 class="text-secondary">
+                            Aptiv | IT Commericial Team
+                        </h5>
+                        <p>
+                            7 Month Internship
+                        </p>
+                        <p>
+                            Supported the introduction of digital adoption solutions using WAlkMe acrosss Salesforce and Icertis. Assisted with user enablement,
+                            plaform adoption and deployment of interactive guidance content designed to improve user productivity and reduce training requirements.
+                        </p>
+                        <button class="btn btn-outline-dark"
+                        data-bs-toggle="modal"
+                        data-bs-target="#experienceModal"
+                        data-title="IT Intern - Aptiv"
+                        data-description="Completed a 7-month internship within the IT Commerical Team at Aptiv. Worked primarily as a WalkMe Builder supporting digital adoption
+                        initiatives across Salesforce and Icertis platforms. Developed interactive guidance and training content to support users during the introduction of new bsuiness
+                        functionaility while reducing the need for lengthy manual training sessions."
+                        data-skills="WalkMe, Salesforce, Icertis, Digitial Adoption, Change Management, Business Analysis, Project Coordinationm, Quality Assurance, Stakeholder Communication, User Support">
+                            View Experience
+
+                        </button>
+                        <div class="col-md-4 text-center" >
+                            <img src="images/aptiv_logo.jpg" alt="Aptiv Logo" class="img-fluid">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="certifications" class="py-5 section-alt">
+            <div class="container">
+                <h2>Certifications</h2>
+                <p class="text-muted">
+                    Professional certifications earned during academic and industry experience.
+                </p>
+                <div class="row g-4 mt-2">
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <h5 class="card-title mb-3">WalkMe Builder Level I</h5>
+                                <div>
+                                    <button type="button"
+                                            class="btn btn-dark-red"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#certificateModal"
+                                            data-title="WalkMe Builder Level I"
+                                            data-description="This certificate helped build a foundation in WalkMe content such as Smart Walk-Thrus, Launchers, ShoutOuts etc,data analytics and content building and designing."
+                                            data-image="images/WMBLevelI.png">
+                                        View Certificate
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body d-flex flex-column justify-content-between">
+                                <h5 class="card-title mb-3">WalkMe Builder Level II</h5>
+                                <div>
+                                    <button type="button"
+                                            class="btn btn-dark-red"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#certificateModal"
+                                            data-title="WalkMe Builder Level II"
+                                            data-description="This certificate helped expand my foundational knowledge in WalkMe and gave me additional experience in Flow Analytsics, UI Experience, Design solutions and more."
+                                            data-image="images/WMBLevelII.png">
+                                        View Certificate
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5">
+            <div class="container">
+                <h1>Contact Me!</h1>
+                <p class="lead">
+                    Feel free to get in touch regarding projects, work experience or collaboration.
+                </p>
+                <div class="mt-4">
+                    <h3>Contact Information</h3>
+                    <p>University Email: X00197167@mytudublin.ie</p>
+                    <p>Mobile: +353 087 091 7887</p>
+                    <p>Location: Dublin, Ireland</p>
+                    <p>
+                        LinkedIn:
+                        <a href="https://www.linkedin.com/in/esther-manciya/" target="_blank">
+                            Esther Okafor Manciya
+                        </a>
+                    </p>
+                    <p>
+                        GitHub:
+                        <a href="https://github.com/esther1207/" target="_blank">
+                            esther1207
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="pb-5">
+            <div class="container">
+                <h3>Send a Message</h3>
+                <form action="">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="contactreason" class="form-label">Reason for Contact</label>
+                        <select class="form-select" id="reason">
+                            <option selected disabled>Select a reason</option>
+                            <option>Employment Opportunity</option>
+                            <option>Internship Opportunity</option>
+                            <option>Project Collaboration</option>
+                            <option>Networking</option>
+                            <option>Academic Enquiry</option>
+                            <option>General Question</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message me...</label>
+                        <textarea class="form-control" rows="5" id="message" maxlength="500"></textarea>
+                        <div class="form-text">
+                            <span id="wordCount">0</span>/500 characters
+                        </div>
+                    </div>
+                    <button class="btn btn-dark">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4 text-center">
+        <p class="mb-0">© 2026 Esther Okafor Manciya</p>
+    </footer>
+
+    <div class="modal fade"
+         id="aboutModal"
+         tabindex="-1"
+         aria-labelledby="aboutModalTitle"
+         aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="aboutModalTitle">About Me</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        I am a final-year Cloud Computing student at Technological University Dublin who is passionate about technology, problem-solving and continuous learning. Through university projects, industry experience and professional certifications, I have gained experience in cloud computing, software development, databases and digital adoption solutions. My goal is to pursue a career in cloud engineering, where I can combine technical expertise with creativity to design scalable, efficient and secure solutions that deliver real value to organisations and their users.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade"
+         id="projectModal"
+         tabindex="-1"
+         aria-labelledby="projectModalTitle"
+         aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-bottom">
+                    <div>
+                        <span class="text-uppercase small fw-semibold text-secondary d-block mb-1">
+                            Project Details
+                        </span>
+                        <h5 class="modal-title mb-0" id="projectModalTitle">Project Title</h5>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body p-4">
+                    <div class="p-3 rounded-3 bg-light border-start border-4 border-dark-red mb-4">
+                        <h6 class="text-uppercase small fw-bold text-secondary mb-2">Overview</h6>
+                        <p id="projectModalDescription" class="mb-0 lh-base"></p>
+                    </div>
+
+                    <div>
+                        <h6 class="text-uppercase small fw-bold text-secondary mb-3">Skills</h6>
+                        <ul id="projectModalSkills"></ul>
+                    </div>
+                </div>
+
+                <div class="modal-footer border-top-0 pt-0 px-4 pb-4">
+                    <button type="button" class="btn btn-dark-red" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade"
+         id="experienceModal"
+         tabindex="-1"
+         aria-labelledby="experienceModalTitle"
+         aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="experienceModalTitle">Experience</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="experienceModalDescription"></p>
+                    <h6 class="mt-4">Skills Developed</h6>
+                    <ul id="experienceModalSkills"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade"
+         id="certificateModal"
+         tabindex="-1"
+         aria-labelledby="certificateModalTitle"
+         aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="certificateModalTitle">Certificate</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="certificationModalDescription"></p>
+                    <img id="certificateModalImage"
+                         src=""
+                         alt="Certificate"
+                         class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/experience.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

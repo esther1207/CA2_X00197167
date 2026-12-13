@@ -1,0 +1,145 @@
+:root {
+    --cream: #f8f5f0;
+    --red-primary: #8b0909;
+    --red-hover: #b20808;
+    --text-dark: #2f2f2f;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+    background-color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(139, 9, 9, 0.15);
+}
+
+.navbar-brand,
+.nav-link {
+    color: var(--text-dark) !important;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--red-primary);
+    font-weight: 700;
+}
+
+.btn-dark {
+    background-color: var(--red-primary);
+    border-color: var(--red-primary);
+}
+
+.btn-dark:hover {
+    background-color: var(--red-hover);
+    border-color: var(--red-hover);
+}
+
+.btn-dark-red {
+    background-color: #7a1c1c;
+    border-color: #7a1c1c;
+    color: #ffffff;
+}
+
+.btn-dark-red:hover,
+.btn-dark-red:focus,
+.btn-dark-red:active {
+    background-color: #5c1313;
+    border-color: #5c1313;
+    color: #ffffff;
+}
+
+.border-dark-red {
+    border: 2px solid #7a1c1c;
+}
+
+.card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(139, 9, 9, 0.25);
+    transition: all 0.3s ease;
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+#projects .container {
+    max-width: 1000px;
+}
+
+#projects .row {
+    justify-content: center;
+}
+
+#projects .card {
+    max-width: 340px;
+    margin: 0 auto;
+}
+
+.badge.bg-warning {
+    background-color: var(--red-primary) !important;
+    color: #ffffff !important;
+}
+
+.interest-item {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(128, 99, 84, 0.2);
+}
+
+.profile-picture {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--red-primary);
+}
+
+.form-control,
+.form-select,
+textarea {
+    background-color: #f4ece4;
+    border: 1px solid #b8a597;
+    color: #333333;
+}
+
+section {
+    position: relative;
+}
+
+section:not(:last-of-type)::after {
+    content: "";
+    display: block;
+    width: 70%;
+    height: 1px;
+    margin: 4rem auto 0;
+    background: rgba(128, 99, 84, 0.2);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.shadow-crimson {
+    box-shadow: 0 6px 20px rgba(139, 9, 9, 0.25);
+}
+
+#projectModal .modal-content {
+    border: 2px solid #7a1c1c;
+    border-radius: 16px;
+}
+
+#projectModalSkills {
+    padding-left: 1.25rem;
+    margin-bottom: 0;
+}
+
+#projectModalSkills li {
+    margin-bottom: 0.35rem;
+}
